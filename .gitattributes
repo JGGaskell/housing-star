@@ -1,0 +1,3 @@
+# GitHub's language bar counts bytes. The executed notebooks are large JSON files (outputs and
+# images), so mark them as documentation to keep them out of the language statistics.
+*.ipynb linguist-documentation
